@@ -28,3 +28,4 @@ git clone https://github.com/junyatakechi/markdown-writing-jayt-core-logic-skill
 - 「/markdown-writing-jayt-core-logic-skill Obsidian に置くノートに、題の見出しは要る？」
 - 「/markdown-writing-jayt-core-logic-skill このノートの `[[ ]]` のリンクを直して」
 - 「/markdown-writing-jayt-core-logic-skill この議事録に、タグとプロパティを付けて」
+- 「/markdown-writing-jayt-core-logic-skill この議事録に、関わる案件とのリレーションを書いて」
