@@ -12,7 +12,7 @@
 プロジェクトのフォルダで、Claude Code では `.claude/skills/` に、Codex では `.agents/skills/` にクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/markdown-writing-jayt-core-logic-skill.git .claude/skills/markdown-writing-jayt-core-logic-skill
+git clone https://github.com/takechi-labs/markdown-writing-jayt-core-logic-skill.git .claude/skills/markdown-writing-jayt-core-logic-skill
 ```
 
 ## セットアップ
