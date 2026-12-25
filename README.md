@@ -1,7 +1,7 @@
 # markdown-writing-jayt-core-logic-skill
 
 マークダウンの文書をどう書くかについて、作成者固有の判断を答える core-logic スキル。
-題と大見出しを、どの階層で書くかを答える。
+題と大見出しをどの階層で書くかと、リンクをどの記法で書くかを答える。
 
 ## 必要なもの
 
@@ -26,3 +26,4 @@ git clone https://github.com/junyatakechi/markdown-writing-jayt-core-logic-skill
 
 - 「/markdown-writing-jayt-core-logic-skill この手順書の見出しの階層を直して」
 - 「/markdown-writing-jayt-core-logic-skill Obsidian に置くノートに、題の見出しは要る？」
+- 「/markdown-writing-jayt-core-logic-skill このノートの `[[ ]]` のリンクを直して」

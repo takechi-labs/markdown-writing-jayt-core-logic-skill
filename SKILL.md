@@ -2,7 +2,7 @@
 name: markdown-writing-jayt-core-logic-skill
 description: "文脈: マークダウンの文書の書き方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.2.0"
+  skill-version: "0.3.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -13,6 +13,7 @@ metadata:
 | 判断名 | 扱うこと | ファイル | 依存する判断 | 計算 |
 |---|---|---|---|---|
 | 題と大見出しの階層 | マークダウンの文書を書く・直すとき、題をどこに書き、大見出しをどの階層から始めるか | [heading-levels.md](references/heading-levels.md) | — | — |
+| リンクの記法 | マークダウンの文書から別の文書やファイルへリンクするとき、どの記法で書き、相手をどう指すか | [link-notation.md](references/link-notation.md) | — | — |
 
 # このスキルの設計上の決まりごと
 
